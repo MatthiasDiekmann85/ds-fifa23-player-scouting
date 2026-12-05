@@ -1,0 +1,9 @@
+/data/extracts/
+/docs/assessment/
+/docs/assignment/
+/presentation/tableau/
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
