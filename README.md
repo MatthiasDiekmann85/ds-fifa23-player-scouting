@@ -1,6 +1,6 @@
 # FIFA 23 – Spielerprofile im Scouting vergleichen
 
-Öffne `presentation/tableau/FIFA_Mini_Project.twbx` in Tableau. Die Arbeitsmappe enthält die Story, den Datenextrakt und die eingebetteten Grafiken.
+[Interaktive FIFA-23-Story auf Tableau Public öffnen](https://public.tableau.com/app/profile/matthias.diekmann/viz/Fifa23_Data/Story1)
 
 Wie lässt sich für das Scouting eine Vergleichsgruppe bilden, wenn ein Datensatz Spieler aus **161 Nationen** mit mehr als 40 Attributen beschreibt? Die Tableau-Story nutzt die FIFA-23-Daten, um von einem Überblick zu gezielten Vergleichen zu gelangen.
 
@@ -12,17 +12,16 @@ Ein Boxplot ordnet die Spieler nach Marktwert in Gruppen von jeweils zehn Millio
 
 Auf der interaktiven Karte lässt sich das Spielerattribut wechseln. Ein weiteres Diagramm stellt die aktuelle Gesamtbewertung dem Potenzial gegenüber und erlaubt die Auswahl eines Landes. Für das Scouting beantworten die Ansichten unterschiedliche Fragen: Welche Länder fallen bei einem Attribut auf, und welche einzelnen Spieler haben Spielraum zwischen ihrem aktuellen Rating und ihrem Potenzial?
 
+## Datenquelle
+
+Im Kurs *Basic and Advanced Tableau* wurden die FIFA-23-Spielerdaten als `FIFA_23_Dataset.csv` bereitgestellt. Die Kursfassung enthält 18.446 Spieler aus 161 Nationen. Eine eng verwandte öffentliche Vergleichsfassung ist der [FIFA 23 Complete Player Dataset auf Kaggle](https://www.kaggle.com/datasets/cashncarry/fifa-23-complete-player-dataset).
+
 Die Bewertungen und Potenziale stammen aus FIFA 23. Sie beschreiben die Spieler im Spiel zum damaligen Datenstand.
 
-Im privaten GitHub-Repository liegen die Fallstudie, die Vorschau und die Projektgrafiken. Die Tableau-Arbeitsmappe einschließlich Datenextrakt sowie die Kurs- und Bewertungsunterlagen werden lokal aufbewahrt.
+## Analyse nachvollziehen
 
-## Lokale Projektstruktur
+Öffne die [Scouting-Story](https://public.tableau.com/app/profile/matthias.diekmann/viz/Fifa23_Data/Story1), wähle auf der Karte ein Spielerattribut und vergleiche die Länder. Wähle anschließend im Diagramm zu Gesamtbewertung und Potenzial ein Land, um die Spielerprofile einzugrenzen. Die Story läuft im Browser.
 
-| Ordner | Inhalt |
-|---|---|
-| `presentation/tableau/` | Vollständige Story in `FIFA_Mini_Project.twbx`, einschließlich Datenextrakt und eingebetteter Grafiken. |
-| `presentation/assets/` | Sieben Grafiken und Logos aus dem Projekt. |
-| `data/extracts/` | `fifa23.hyper`, eine separate Kopie des in der finalen Arbeitsmappe gespeicherten Tableau-Datenextrakts. |
-| `results/figures/` | Unveränderte Vorschau der Länderkarte aus der Arbeitsmappe. |
-| `docs/assignment/` | Beide Teile der Kursaufgabe als PowerPoint-Dateien. |
-| `docs/assessment/` | Persönlicher Bewertungsexport. |
+Für eine eigene Analyse mit den Kursdaten: Im Material zu *Basic and Advanced Tableau* liegt `FIFA_23_Dataset.csv` im Ordner `Daten/`. Öffne die Datei in Tableau über **Verbinden → Textdatei**. Für die verlinkte Kaggle-Vergleichsfassung können Spalten und Werte abweichen.
+
+[![Länderkarte der FIFA-23-Story mit Attributauswahl](results/figures/scouting.png)](https://public.tableau.com/app/profile/matthias.diekmann/viz/Fifa23_Data/Story1)
